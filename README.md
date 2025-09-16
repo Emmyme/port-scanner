@@ -21,7 +21,7 @@ This is a basic port scanner that demonstrates Go concurrency concepts using gor
 
 ### Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Emmyme/port-scanner
 cd port-scanner
 go mod init port-scanner
 go get github.com/charmbracelet/lipgloss
